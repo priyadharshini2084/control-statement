@@ -1,0 +1,65 @@
+public class Main {
+    public static void main(String[] args) {
+        int a = 30;
+        int s = 10;
+
+        if (a + s > 35) {
+            System.out.println("a+s is greater than 35");                  //SIMPLE STATEMENT
+
+            int c = 4;   
+            int d = 10;
+            if (c + 10 < 15) {
+                System.out.println("c+d is lesser than 15");
+            }
+        }
+    }
+}
+
+a+s is greater than 35
+c+d is lesser than 15
+
+=== Code Execution Successful ===
+
+
+                                                     --------------------------------------------
+
+
+public class Main {
+public static void main(String[] args) {
+int num = 12;
+if(num%4 ==0)
+  System.out.println(num+ "is even");                                 #IF-ELSE STATEMENT
+else{
+ System.out.println(num+ "is odd");
+}
+}
+}  
+
+
+12is even
+
+=== Code Execution Successful ===
+                                                    --------------------------------------------------------
+public class Main {
+public static void main(String[] args) {
+   String employee  = "aarish";
+    String id ="102";
+  if (employee.equals("aarish") && id =="102"){
+   System.out.println("employee:aarish id:102");
+  }
+  else if (employee.equals("priya")&&id =="103"){                   # if-else-if ladder
+   System.out.println("employee:priya | id:103");
+}
+ else if (employee.equals("rohini")&&id =="104"){
+   System.out.println("employee:rohini |id:104");
+}
+else{
+    System.out.println("employee founded");
+}
+}
+}
+
+employee:aarish id:103
+
+=== Code Execution Successful ===
+       
